@@ -79,6 +79,26 @@ ready(async () => {
         activeTabId = event.dataset.id;
     }
 
+    function handleInputOnSearch(event) {
+        CATALOG_ITEMS.innerHTML = '';
+
+        let filtered;
+        if (activeTabId === 'all') {
+            filtered = (items || [])
+                .filter(el => el.name.toLowerCase().includes(event.value.toLowerCase()))
+                .slice(0, countItemsVisible);
+        } else {
+            filtered = (items || [])
+                .filter(el => el.badge?.id === activeTabId)
+                .filter(el => el.name.toLowerCase().includes(event.value.toLowerCase()))
+                .slice(0, countItemsVisible);
+        }
+
+        filtered.forEach(renderCards);
+
+        toggleLoadMoreButton();
+    }
+
     function handleClickOnTab(event) {
         activateTab(event);
 
@@ -99,6 +119,8 @@ ready(async () => {
         filtered.forEach(renderCards);
 
         toggleLoadMoreButton();
+
+        document.querySelector('.search__input').value = '';
     }
 
     function handleClickOnButtonLoadMore() {
@@ -160,6 +182,8 @@ ready(async () => {
             });
 
             document.querySelector('.button-load-more').addEventListener('click', handleClickOnButtonLoadMore);
+
+            document.querySelector('.search__input').addEventListener('input', (event) => handleInputOnSearch(event.currentTarget));
 
             toggleLoadMoreButton();
         }

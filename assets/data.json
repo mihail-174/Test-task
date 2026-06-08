@@ -98,6 +98,17 @@
         "price": "240",
         "authorName": "Cody Fisher"
     },
+    {
+        "id": 9,
+        "name": "User Experience. Human-centered Design",
+        "badge": {
+            "id": "design",
+            "name": "Design"
+        },
+        "imageUrl": "/assets/images/image-09.jpg",
+        "price": "240",
+        "authorName": "Cody Fisher"
+    },
 
     {
         "id": 1,
@@ -187,104 +198,26 @@
         "price": "150",
         "authorName": "Kathryn Murphy"
     },
-
     {
-        "id": 7,
-        "name": "Highload Software Architecture",
+        "id": 9,
+        "name": "User Experience. Human-centered Design",
         "badge": {
-            "id": "development",
-            "name": "Development"
+            "id": "design",
+            "name": "Design"
         },
-        "imageUrl": "/assets/images/image-07.jpg",
-        "price": "600",
-        "authorName": "Brooklyn Simmons"
+        "imageUrl": "/assets/images/image-09.jpg",
+        "price": "240",
+        "authorName": "Cody Fisher"
     },
     {
-        "id": 7,
-        "name": "Highload Software Architecture",
+        "id": 9,
+        "name": "User Experience. Human-centered Design",
         "badge": {
-            "id": "development",
-            "name": "Development"
+            "id": "design",
+            "name": "Design"
         },
-        "imageUrl": "/assets/images/image-07.jpg",
-        "price": "600",
-        "authorName": "Brooklyn Simmons"
-    },
-    {
-        "id": 7,
-        "name": "Highload Software Architecture",
-        "badge": {
-            "id": "development",
-            "name": "Development"
-        },
-        "imageUrl": "/assets/images/image-07.jpg",
-        "price": "600",
-        "authorName": "Brooklyn Simmons"
-    },
-    {
-        "id": 7,
-        "name": "Highload Software Architecture",
-        "badge": {
-            "id": "development",
-            "name": "Development"
-        },
-        "imageUrl": "/assets/images/image-07.jpg",
-        "price": "600",
-        "authorName": "Brooklyn Simmons"
-    },
-    {
-        "id": 7,
-        "name": "Highload Software Architecture",
-        "badge": {
-            "id": "development",
-            "name": "Development"
-        },
-        "imageUrl": "/assets/images/image-07.jpg",
-        "price": "600",
-        "authorName": "Brooklyn Simmons"
-    },
-    {
-        "id": 7,
-        "name": "Highload Software Architecture",
-        "badge": {
-            "id": "development",
-            "name": "Development"
-        },
-        "imageUrl": "/assets/images/image-07.jpg",
-        "price": "600",
-        "authorName": "Brooklyn Simmons"
-    },
-    {
-        "id": 7,
-        "name": "Highload Software Architecture",
-        "badge": {
-            "id": "development",
-            "name": "Development"
-        },
-        "imageUrl": "/assets/images/image-07.jpg",
-        "price": "600",
-        "authorName": "Brooklyn Simmons"
-    },
-    {
-        "id": 7,
-        "name": "Highload Software Architecture",
-        "badge": {
-            "id": "development",
-            "name": "Development"
-        },
-        "imageUrl": "/assets/images/image-07.jpg",
-        "price": "600",
-        "authorName": "Brooklyn Simmons"
-    },
-    {
-        "id": 7,
-        "name": "Highload Software Architecture",
-        "badge": {
-            "id": "development",
-            "name": "Development"
-        },
-        "imageUrl": "/assets/images/image-07.jpg",
-        "price": "600",
-        "authorName": "Brooklyn Simmons"
+        "imageUrl": "/assets/images/image-09.jpg",
+        "price": "240",
+        "authorName": "Cody Fisher"
     }
 ]
