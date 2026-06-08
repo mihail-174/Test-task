@@ -1,0 +1,290 @@
+[
+    {
+        "id": 1,
+        "name": "The Ultimate Google Ads Training Course",
+        "badge": {
+            "id": "marketing",
+            "name": "Marketing"
+        },
+        "imageUrl": "/assets/images/image-01.jpg",
+        "price": "100",
+        "authorName": "Jerome Bell"
+    },
+    {
+        "id": 2,
+        "name": "Product Management Fundamentals",
+        "badge": {
+            "id": "management",
+            "name": "Management"
+        },
+        "imageUrl": "/assets/images/image-02.jpg",
+        "price": "480",
+        "authorName": "Marvin McKinney"
+    },
+    {
+        "id": 3,
+        "name": "HR Management and Analytics",
+        "badge": {
+            "id": "hr-recruting",
+            "name": "HR & Recruting"
+        },
+        "imageUrl": "/assets/images/image-03.jpg",
+        "price": "200",
+        "authorName": "Leslie Alexander Li"
+    },
+    {
+        "id": 4,
+        "name": "Brand Management & PR Communications",
+        "badge": {
+            "id": "marketing",
+            "name": "Marketing"
+        },
+        "imageUrl": "/assets/images/image-04.jpg",
+        "price": "530",
+        "authorName": "Kristin Watson"
+    },
+    {
+        "id": 5,
+        "name": "Graphic Design Basic",
+        "badge": {
+            "id": "design",
+            "name": "Design"
+        },
+        "imageUrl": "/assets/images/image-05.jpg",
+        "price": "500",
+        "authorName": "Guy Hawkins"
+    },
+    {
+        "id": 6,
+        "name": "Business Development Management",
+        "badge": {
+            "id": "management",
+            "name": "Management"
+        },
+        "imageUrl": "/assets/images/image-06.jpg",
+        "price": "400",
+        "authorName": "Dianne Russell"
+    },
+    {
+        "id": 7,
+        "name": "Highload Software Architecture",
+        "badge": {
+            "id": "development",
+            "name": "Development"
+        },
+        "imageUrl": "/assets/images/image-07.jpg",
+        "price": "600",
+        "authorName": "Brooklyn Simmons"
+    },
+    {
+        "id": 8,
+        "name": "Human Resources – Selection and Recruitment",
+        "badge": {
+            "id": "hr-recruting",
+            "name": "HR & Recruting"
+        },
+        "imageUrl": "/assets/images/image-08.jpg",
+        "price": "150",
+        "authorName": "Kathryn Murphy"
+    },
+    {
+        "id": 9,
+        "name": "User Experience. Human-centered Design",
+        "badge": {
+            "id": "design",
+            "name": "Design"
+        },
+        "imageUrl": "/assets/images/image-09.jpg",
+        "price": "240",
+        "authorName": "Cody Fisher"
+    },
+
+    {
+        "id": 1,
+        "name": "The Ultimate Google Ads Training Course",
+        "badge": {
+            "id": "marketing",
+            "name": "Marketing"
+        },
+        "imageUrl": "/assets/images/image-01.jpg",
+        "price": "100",
+        "authorName": "Jerome Bell"
+    },
+    {
+        "id": 2,
+        "name": "Product Management Fundamentals",
+        "badge": {
+            "id": "management",
+            "name": "Management"
+        },
+        "imageUrl": "/assets/images/image-02.jpg",
+        "price": "480",
+        "authorName": "Marvin McKinney"
+    },
+    {
+        "id": 3,
+        "name": "HR Management and Analytics",
+        "badge": {
+            "id": "hr-recruting",
+            "name": "HR & Recruting"
+        },
+        "imageUrl": "/assets/images/image-03.jpg",
+        "price": "200",
+        "authorName": "Leslie Alexander Li"
+    },
+    {
+        "id": 4,
+        "name": "Brand Management & PR Communications",
+        "badge": {
+            "id": "marketing",
+            "name": "Marketing"
+        },
+        "imageUrl": "/assets/images/image-04.jpg",
+        "price": "530",
+        "authorName": "Kristin Watson"
+    },
+    {
+        "id": 5,
+        "name": "Graphic Design Basic",
+        "badge": {
+            "id": "design",
+            "name": "Design"
+        },
+        "imageUrl": "/assets/images/image-05.jpg",
+        "price": "500",
+        "authorName": "Guy Hawkins"
+    },
+    {
+        "id": 6,
+        "name": "Business Development Management",
+        "badge": {
+            "id": "management",
+            "name": "Management"
+        },
+        "imageUrl": "/assets/images/image-06.jpg",
+        "price": "400",
+        "authorName": "Dianne Russell"
+    },
+    {
+        "id": 7,
+        "name": "Highload Software Architecture",
+        "badge": {
+            "id": "development",
+            "name": "Development"
+        },
+        "imageUrl": "/assets/images/image-07.jpg",
+        "price": "600",
+        "authorName": "Brooklyn Simmons"
+    },
+    {
+        "id": 8,
+        "name": "Human Resources – Selection and Recruitment",
+        "badge": {
+            "id": "hr-recruting",
+            "name": "HR & Recruting"
+        },
+        "imageUrl": "/assets/images/image-08.jpg",
+        "price": "150",
+        "authorName": "Kathryn Murphy"
+    },
+
+    {
+        "id": 7,
+        "name": "Highload Software Architecture",
+        "badge": {
+            "id": "development",
+            "name": "Development"
+        },
+        "imageUrl": "/assets/images/image-07.jpg",
+        "price": "600",
+        "authorName": "Brooklyn Simmons"
+    },
+    {
+        "id": 7,
+        "name": "Highload Software Architecture",
+        "badge": {
+            "id": "development",
+            "name": "Development"
+        },
+        "imageUrl": "/assets/images/image-07.jpg",
+        "price": "600",
+        "authorName": "Brooklyn Simmons"
+    },
+    {
+        "id": 7,
+        "name": "Highload Software Architecture",
+        "badge": {
+            "id": "development",
+            "name": "Development"
+        },
+        "imageUrl": "/assets/images/image-07.jpg",
+        "price": "600",
+        "authorName": "Brooklyn Simmons"
+    },
+    {
+        "id": 7,
+        "name": "Highload Software Architecture",
+        "badge": {
+            "id": "development",
+            "name": "Development"
+        },
+        "imageUrl": "/assets/images/image-07.jpg",
+        "price": "600",
+        "authorName": "Brooklyn Simmons"
+    },
+    {
+        "id": 7,
+        "name": "Highload Software Architecture",
+        "badge": {
+            "id": "development",
+            "name": "Development"
+        },
+        "imageUrl": "/assets/images/image-07.jpg",
+        "price": "600",
+        "authorName": "Brooklyn Simmons"
+    },
+    {
+        "id": 7,
+        "name": "Highload Software Architecture",
+        "badge": {
+            "id": "development",
+            "name": "Development"
+        },
+        "imageUrl": "/assets/images/image-07.jpg",
+        "price": "600",
+        "authorName": "Brooklyn Simmons"
+    },
+    {
+        "id": 7,
+        "name": "Highload Software Architecture",
+        "badge": {
+            "id": "development",
+            "name": "Development"
+        },
+        "imageUrl": "/assets/images/image-07.jpg",
+        "price": "600",
+        "authorName": "Brooklyn Simmons"
+    },
+    {
+        "id": 7,
+        "name": "Highload Software Architecture",
+        "badge": {
+            "id": "development",
+            "name": "Development"
+        },
+        "imageUrl": "/assets/images/image-07.jpg",
+        "price": "600",
+        "authorName": "Brooklyn Simmons"
+    },
+    {
+        "id": 7,
+        "name": "Highload Software Architecture",
+        "badge": {
+            "id": "development",
+            "name": "Development"
+        },
+        "imageUrl": "/assets/images/image-07.jpg",
+        "price": "600",
+        "authorName": "Brooklyn Simmons"
+    }
+]

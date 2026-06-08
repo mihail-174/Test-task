@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="/assets/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div class="block block-catalog">
+            <div class="block__header">
+                <div class="block__title-before">Enjoy your studying!</div>
+                <div class="block__title">Our online courses</div>
+            </div>
+            <div class="block__content block-catalog__content">
+                <div class="block-catalog__action">
+                    <div class="block-catalog__tabs tabs">
+                        <div class="tabs__tab" data-id="all">
+                            <div class="tabs__tab-name">All</div>
+                            <div class="tabs__tab-count">17</div>
+                        </div>
+                        <div class="tabs__tab" data-id="marketing">
+                            <div class="tabs__tab-name">Marketing</div>
+                            <div class="tabs__tab-count">4</div>
+                        </div>
+                        <div class="tabs__tab" data-id="management">
+                            <div class="tabs__tab-name">Management</div>
+                            <div class="tabs__tab-count">3</div>
+                        </div>
+                        <div class="tabs__tab" data-id="hr-recruting">
+                            <div class="tabs__tab-name">HR & Recruting</div>
+                            <div class="tabs__tab-count">5</div>
+                        </div>
+                        <div class="tabs__tab" data-id="design">
+                            <div class="tabs__tab-name">Design</div>
+                            <div class="tabs__tab-count">2</div>
+                        </div>
+                        <div class="tabs__tab" data-id="development">
+                            <div class="tabs__tab-name">Development</div>
+                            <div class="tabs__tab-count">3</div>
+                        </div>
+                    </div>
+                    <div class="block-catalog__search">
+                        <form class="search">
+                            <div class="search__query">
+                                <input type="text" class="search__input" placeholder="Search course..." value="" />
+                            </div>
+                            <div class="search__action">
+                                <button class="search__submit">
+                                    <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M6.41667 1.33333C3.60922 1.33333 1.33333 3.60922 1.33333 6.41667C1.33333 9.22411 3.60922 11.5 6.41667 11.5C7.81926 11.5 9.08811 10.9328 10.0085 10.0137C10.9307 9.09288 11.5 7.82189 11.5 6.41667C11.5 3.60922 9.22411 1.33333 6.41667 1.33333ZM0 6.41667C0 2.87284 2.87284 0 6.41667 0C9.96049 0 12.8333 2.87284 12.8333 6.41667C12.8333 7.94947 12.2952 9.35754 11.3986 10.4609L14.1376 13.1948C14.3982 13.4549 14.3986 13.877 14.1385 14.1376C13.8784 14.3982 13.4563 14.3986 13.1957 14.1385L10.4553 11.4032C9.35281 12.297 7.94689 12.8333 6.41667 12.8333C2.87284 12.8333 0 9.96049 0 6.41667Z" fill="#9A9CA5" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="block-catalog__items"></div>
+            </div>
+            <div class="block__footer block-catalog__footer">
+                <button class="button button-load-more">
+                    <span class="button__icon">
+                        <svg width="22" height="20" viewBox="0 0 22 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M1 0C1.55228 0 2 0.447715 2 1V5.43632C3.65803 2.20928 7.01998 0 10.9 0C15.2556 0 18.9584 2.78413 20.3307 6.66675C20.5147 7.18747 20.2418 7.75879 19.7211 7.94284C19.2004 8.12689 18.6291 7.85396 18.445 7.33325C17.3463 4.22472 14.3817 2 10.9 2C7.93996 2 5.35365 3.60799 3.96994 6H6.99996C7.55225 6 7.99996 6.44772 7.99996 7C7.99996 7.55228 7.55225 8 6.99996 8H1C0.447715 8 0 7.55228 0 7V1C0 0.447715 0.447715 0 1 0Z" fill="#424551" />
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M2.07703 12.0572C2.59775 11.8731 3.16907 12.146 3.35312 12.6668C4.45183 15.7753 7.41647 18 10.8982 18C13.8582 18 16.4445 16.392 17.8282 14H14.7982C14.2459 14 13.7982 13.5523 13.7982 13C13.7982 12.4477 14.2459 12 14.7982 12H20.7981C21.3504 12 21.7981 12.4477 21.7981 13V19C21.7981 19.5523 21.3504 20 20.7981 20C20.2459 20 19.7981 19.5523 19.7981 19V14.5637C18.1401 17.7907 14.7782 20 10.8982 20C6.54254 20 2.83975 17.2159 1.46744 13.3332C1.28339 12.8125 1.55632 12.2412 2.07703 12.0572Z" fill="#424551" />
+                        </svg>
+                    </span>
+                    <span class="button__name">Load more</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/assets/script.js"></script>
+</body>
+</html>
+
+
+
+<!--                    <div class="card" data-id="marketing">-->
+<!--                        <div class="card__image-wrapper">-->
+<!--                            <img class="card__image" src="/assets/images/image-01.jpg" alt="" width="390" height="240" loading="lazy" />-->
+<!--                        </div>-->
+<!--                        <div class="card__content">-->
+<!--                            <div class="card__badges">-->
+<!--                                <div class="badge badge-marketing">Marketing</div>-->
+<!--                            </div>-->
+<!--                            <div class="card__title">The Ultimate Google Ads Training Course</div>-->
+<!--                            <div class="card__commerce">-->
+<!--                                <div class="card__price">-->
+<!--                                    <div class="price">-->
+<!--                                        <div class="price__suffix">$</div>-->
+<!--                                        <div class="price__value">100</div>-->
+<!--                                    </div>-->
+<!--                                </div>-->
+<!--                                <div class="card__author">by <span>Jerome Bell</span></div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="card" data-id="management">-->
+<!--                        <div class="card__image-wrapper">-->
+<!--                            <img class="card__image" src="/assets/images/image-02.jpg" alt="" width="390" height="240" loading="lazy" />-->
+<!--                        </div>-->
+<!--                        <div class="card__content">-->
+<!--                            <div class="card__badges">-->
+<!--                                <div class="badge badge-management">Management</div>-->
+<!--                            </div>-->
+<!--                            <div class="card__title">Prduct Management Fundamentals</div>-->
+<!--                            <div class="card__commerce">-->
+<!--                                <div class="card__price">-->
+<!--                                    <div class="price">-->
+<!--                                        <div class="price__suffix">$</div>-->
+<!--                                        <div class="price__value">480</div>-->
+<!--                                    </div>-->
+<!--                                </div>-->
+<!--                                <div class="card__author">by <span>Marvin McKinney</span></div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="card" data-id="hr-recruting">-->
+<!--                        <div class="card__image-wrapper">-->
+<!--                            <img class="card__image" src="/assets/images/image-03.jpg" alt="" width="390" height="240" loading="lazy" />-->
+<!--                        </div>-->
+<!--                        <div class="card__content">-->
+<!--                            <div class="card__badges">-->
+<!--                                <div class="badge badge-hr-recruting">HR & Recruting</div>-->
+<!--                            </div>-->
+<!--                            <div class="card__title">HR  Management and Analytics</div>-->
+<!--                            <div class="card__commerce">-->
+<!--                                <div class="card__price">-->
+<!--                                    <div class="price">-->
+<!--                                        <div class="price__suffix">$</div>-->
+<!--                                        <div class="price__value">200</div>-->
+<!--                                    </div>-->
+<!--                                </div>-->
+<!--                                <div class="card__author">by <span>Leslie Alexander Li</span></div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="card" data-id="marketing">-->
+<!--                        <div class="card__image-wrapper">-->
+<!--                            <img class="card__image" src="/assets/images/image-04.jpg" alt="" width="390" height="240" loading="lazy" />-->
+<!--                        </div>-->
+<!--                        <div class="card__content">-->
+<!--                            <div class="card__badges">-->
+<!--                                <div class="badge badge-marketing">Marketing</div>-->
+<!--                            </div>-->
+<!--                            <div class="card__title">Brand Management & PR Communications</div>-->
+<!--                            <div class="card__commerce">-->
+<!--                                <div class="card__price">-->
+<!--                                    <div class="price">-->
+<!--                                        <div class="price__suffix">$</div>-->
+<!--                                        <div class="price__value">530</div>-->
+<!--                                    </div>-->
+<!--                                </div>-->
+<!--                                <div class="card__author">by <span>Kristin Watson</span></div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="card" data-id="design">-->
+<!--                        <div class="card__image-wrapper">-->
+<!--                            <img class="card__image" src="/assets/images/image-05.jpg" alt="" width="390" height="240" loading="lazy" />-->
+<!--                        </div>-->
+<!--                        <div class="card__content">-->
+<!--                            <div class="card__badges">-->
+<!--                                <div class="badge badge-design">Design</div>-->
+<!--                            </div>-->
+<!--                            <div class="card__title">Graphic Design Basic</div>-->
+<!--                            <div class="card__commerce">-->
+<!--                                <div class="card__price">-->
+<!--                                    <div class="price">-->
+<!--                                        <div class="price__suffix">$</div>-->
+<!--                                        <div class="price__value">500</div>-->
+<!--                                    </div>-->
+<!--                                </div>-->
+<!--                                <div class="card__author">by <span>Guy Hawkins</span></div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="card" data-id="management">-->
+<!--                        <div class="card__image-wrapper">-->
+<!--                            <img class="card__image" src="/assets/images/image-06.jpg" alt="" width="390" height="240" loading="lazy" />-->
+<!--                        </div>-->
+<!--                        <div class="card__content">-->
+<!--                            <div class="card__badges">-->
+<!--                                <div class="badge badge-management">Management</div>-->
+<!--                            </div>-->
+<!--                            <div class="card__title">Business Development Management</div>-->
+<!--                            <div class="card__commerce">-->
+<!--                                <div class="card__price">-->
+<!--                                    <div class="price">-->
+<!--                                        <div class="price__suffix">$</div>-->
+<!--                                        <div class="price__value">400</div>-->
+<!--                                    </div>-->
+<!--                                </div>-->
+<!--                                <div class="card__author">by <span>Dianne Russell</span></div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="card" data-id="development">-->
+<!--                        <div class="card__image-wrapper">-->
+<!--                            <img class="card__image" src="/assets/images/image-07.jpg" alt="" width="390" height="240" loading="lazy" />-->
+<!--                        </div>-->
+<!--                        <div class="card__content">-->
+<!--                            <div class="card__badges">-->
+<!--                                <div class="badge badge-development">Development</div>-->
+<!--                            </div>-->
+<!--                            <div class="card__title">Highload Software Architecture</div>-->
+<!--                            <div class="card__commerce">-->
+<!--                                <div class="card__price">-->
+<!--                                    <div class="price">-->
+<!--                                        <div class="price__suffix">$</div>-->
+<!--                                        <div class="price__value">600</div>-->
+<!--                                    </div>-->
+<!--                                </div>-->
+<!--                                <div class="card__author">by <span>Brooklyn Simmons</span></div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="card" data-id="hr-recruting">-->
+<!--                        <div class="card__image-wrapper">-->
+<!--                            <img class="card__image" src="/assets/images/image-08.jpg" alt="" width="390" height="240" loading="lazy" />-->
+<!--                        </div>-->
+<!--                        <div class="card__content">-->
+<!--                            <div class="card__badges">-->
+<!--                                <div class="badge badge-hr-recruting">HR & Recruting</div>-->
+<!--                            </div>-->
+<!--                            <div class="card__title">Human Resources – Selection and Recruitment</div>-->
+<!--                            <div class="card__commerce">-->
+<!--                                <div class="card__price">-->
+<!--                                    <div class="price">-->
+<!--                                        <div class="price__suffix">$</div>-->
+<!--                                        <div class="price__value">150</div>-->
+<!--                                    </div>-->
+<!--                                </div>-->
+<!--                                <div class="card__author">by <span>by Kathryn Murphy</span></div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="card" data-id="design">-->
+<!--                        <div class="card__image-wrapper">-->
+<!--                            <img class="card__image" src="/assets/images/image-09.jpg" alt="" width="390" height="240" loading="lazy" />-->
+<!--                        </div>-->
+<!--                        <div class="card__content">-->
+<!--                            <div class="card__badges">-->
+<!--                                <div class="badge badge-design">Design</div>-->
+<!--                            </div>-->
+<!--                            <div class="card__title">User Experience. Human-centered Design</div>-->
+<!--                            <div class="card__commerce">-->
+<!--                                <div class="card__price">-->
+<!--                                    <div class="price">-->
+<!--                                        <div class="price__suffix">$</div>-->
+<!--                                        <div class="price__value">240</div>-->
+<!--                                    </div>-->
+<!--                                </div>-->
+<!--                                <div class="card__author">by <span>Cody Fisher</span></div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+
+<!--                    <div class="card" data-id="marketing">-->
+<!--                        <div class="card__image-wrapper">-->
+<!--                            <img class="card__image" src="/assets/images/image-01.jpg" alt="" width="390" height="240" loading="lazy" />-->
+<!--                        </div>-->
+<!--                        <div class="card__content">-->
+<!--                            <div class="card__badges">-->
+<!--                                <div class="badge badge-marketing">Marketing</div>-->
+<!--                            </div>-->
+<!--                            <div class="card__title">The Ultimate Google Ads Training Course</div>-->
+<!--                            <div class="card__commerce">-->
+<!--                                <div class="card__price">-->
+<!--                                    <div class="price">-->
+<!--                                        <div class="price__suffix">$</div>-->
+<!--                                        <div class="price__value">100</div>-->
+<!--                                    </div>-->
+<!--                                </div>-->
+<!--                                <div class="card__author">by <span>Jerome Bell</span></div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
